@@ -1,0 +1,9 @@
+[ INFO ] Device booting into Diagnostics...
+[ INFO ] Preparing diagnostics payload...
+[ INFO ] Sending payload...
+[ INFO ] Loading payload...   0% (2048 / 1541440 bytes)
+[ INFO ] Loading payload...  30% (462432 / 1541440 bytes)
+[ INFO ] Loading payload...  60% (924864 / 1541440 bytes)
+[ INFO ] Loading payload... 100% (1541440 / 1541440 bytes)
+[ OK ] Diagnostics bundle ready for iPhone11,8
+[ OK ] Device is now in Diagnostics mode

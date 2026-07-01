@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bootraider"
+version = "0.1.0"
+description = "A personal-use jailbreak/diagnostics GUI for iOS devices you own, built on top of existing open-source tooling (pymobiledevice3, gaster, usbliter8)."
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6",
+    "pymobiledevice3>=4.0",
+    "requests>=2.31",
+    "pyusb>=1.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-qt>=4.2",
+    "responses>=0.24",
+]
+
+[project.scripts]
+bootraider = "bootraider.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["bootraider*"]
+
+[tool.setuptools.package-data]
+bootraider = ["ui/theme.qss", "resources/*.json", "resources/mock_logs/*.log"]

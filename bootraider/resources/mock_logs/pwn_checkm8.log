@@ -1,0 +1,11 @@
+[ INFO ] Waiting for device in DFU mode...
+[ OK ] Device found: iPhone10,4 (A11, CPID 0x8015)
+[ INFO ] Sending checkm8 exploit stage 1...
+[ INFO ] Sending checkm8 exploit stage 2...
+[ OK ] Exploit succeeded, device is now pwned
+[ INFO ] Loading pwned iBSS...   0% (0 / 851968 bytes)
+[ INFO ] Loading pwned iBSS...  25% (212992 / 851968 bytes)
+[ INFO ] Loading pwned iBSS...  50% (425984 / 851968 bytes)
+[ INFO ] Loading pwned iBSS...  75% (638976 / 851968 bytes)
+[ INFO ] Loading pwned iBSS... 100% (851968 / 851968 bytes)
+[ OK ] Device booted into pwned recovery

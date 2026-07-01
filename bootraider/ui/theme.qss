@@ -1,0 +1,72 @@
+QMainWindow, QWidget#centralWidget {
+    background-color: #0b1220;
+}
+
+QLabel#titleLabel {
+    color: #e6f1ff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+QLabel#subtitleLabel {
+    color: #7d8aa0;
+    font-size: 12px;
+}
+
+QLabel#statusLabel {
+    color: #35d0c8;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 0;
+}
+
+QPushButton {
+    background-color: #17223a;
+    color: #d7e2f5;
+    border: 1px solid #24314f;
+    border-radius: 6px;
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 13px;
+}
+
+QPushButton:hover:!disabled {
+    background-color: #1e2c4a;
+}
+
+QPushButton:disabled {
+    color: #4a5670;
+}
+
+QPushButton#primaryButton {
+    background-color: #17c9be;
+    color: #04211f;
+    font-weight: 700;
+    border: none;
+}
+
+QPushButton#primaryButton:hover:!disabled {
+    background-color: #2ddccf;
+}
+
+QTextEdit#logConsole {
+    background-color: #060b14;
+    color: #c7d3e8;
+    border: 1px solid #1c2740;
+    border-radius: 6px;
+    font-family: "Consolas", "Menlo", "Monospace";
+    font-size: 12px;
+}
+
+QProgressBar {
+    background-color: #17223a;
+    border: 1px solid #24314f;
+    border-radius: 4px;
+    color: #d7e2f5;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #17c9be;
+    border-radius: 4px;
+}

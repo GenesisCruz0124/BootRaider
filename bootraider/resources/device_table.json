@@ -1,0 +1,17 @@
+{
+    "0x7000": { "chip": "A8", "family": "arm64", "examples": ["iPhone7,1", "iPhone7,2"] },
+    "0x7001": { "chip": "A8X", "family": "arm64", "examples": ["iPad6,7", "iPad6,8"] },
+    "0x8000": { "chip": "A9", "family": "arm64", "examples": ["iPhone8,1", "iPhone8,2"] },
+    "0x8003": { "chip": "A9", "family": "arm64", "examples": ["iPhone8,4"] },
+    "0x8001": { "chip": "A9X", "family": "arm64", "examples": ["iPad6,3", "iPad6,4"] },
+    "0x8010": { "chip": "A10", "family": "arm64", "examples": ["iPhone9,1", "iPhone9,3"] },
+    "0x8011": { "chip": "A10X", "family": "arm64", "examples": ["iPad7,3", "iPad7,4"] },
+    "0x8015": { "chip": "A11", "family": "arm64", "examples": ["iPhone10,1", "iPhone10,4"] },
+    "0x8027": { "chip": "T2", "family": "arm64", "examples": ["Bridge OS"] },
+    "0x8020": { "chip": "A12", "family": "arm64e", "examples": ["iPhone11,2", "iPhone11,8"] },
+    "0x8022": { "chip": "A12X", "family": "arm64e", "examples": ["iPad8,1", "iPad8,2"] },
+    "0x8023": { "chip": "A12Z", "family": "arm64e", "examples": ["iPad8,11", "iPad8,12"] },
+    "0x8030": { "chip": "A13", "family": "arm64e", "examples": ["iPhone12,1", "iPhone12,3"] },
+    "0x8101": { "chip": "S4", "family": "arm64e", "examples": ["Watch4,1"] },
+    "0x8103": { "chip": "S5", "family": "arm64e", "examples": ["Watch5,1"] }
+}

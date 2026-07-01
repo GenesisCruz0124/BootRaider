@@ -1,0 +1,14 @@
+[ INFO ] Looking up signed firmware for iPhone11,8...
+[ OK ] Found signed build 16B92 (iOS 14.8)
+[ INFO ] Downloading firmware components...
+[ INFO ] Downloading...   10% (154144 / 1541440 bytes)
+[ INFO ] Downloading...   40% (616576 / 1541440 bytes)
+[ INFO ] Downloading...   70% (1078988 / 1541440 bytes)
+[ INFO ] Downloading...  100% (1541440 / 1541440 bytes)
+[ OK ] Firmware components downloaded
+[ INFO ] Entering recovery mode...
+[ INFO ] Erasing device and installing firmware...
+[ INFO ] Restoring...  20%
+[ INFO ] Restoring...  60%
+[ INFO ] Restoring...  90%
+[ OK ] Restore finished, device is booting
